@@ -1,6 +1,8 @@
 # Fight Vania Record
 
-Every bet Fight Vania makes is written to its own file and fingerprinted before the fight.
+The betting record of Mort AI, Fight Vania's betting model. Every bet Mort AI calls, whether
+placed or not, and every bet Fight Vania's founder places is written to its own file and
+fingerprinted before the fight.
 Before each card, one code (a Merkle root) covering every bet file so far is posted here.
 The bet files themselves are not posted here.
 
