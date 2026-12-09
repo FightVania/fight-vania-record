@@ -24,6 +24,11 @@ Next to each root are three timestamp receipts, made the moment it was written:
 - `.ots`: OpenTimestamps, anchored in Bitcoin
 - `.digicert.tsr` and `.sectigo.tsr`: RFC 3161 timestamps signed by DigiCert and Sectigo
 
+The two company timestamps are complete at once. The `.ots` starts as a promise from the
+OpenTimestamps servers and is finished a few hours later, once Bitcoin has recorded it. A daily
+job in this repository (`.github/workflows/finish-receipts.yml`, running `finish_receipts.py`)
+finishes it and commits the finished receipt. It touches nothing else.
+
 ## How to check
 
 1. **The time.** Upload the `.json` and its `.ots` at https://opentimestamps.org, or run
